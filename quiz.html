@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>योग, नेचुरोप्याथी र आयुर्वेद प्रश्नोत्तरी</title>
+    <link rel="stylesheet" href="quiz-styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="quiz-header">
+            <h1>योग, नेचुरोप्याथी र आयुर्वेद प्रश्नोत्तरी</h1>
+            <div class="quiz-info">
+                <span>कुल प्रश्नहरू: ६०</span>
+                <span>समय: असीमित</span>
+            </div>
+        </header>
+
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="welcome-content">
+                <img src="photo.png" alt="योग शिक्षक" class="teacher-photo">
+                <h2>स्वागतम्!</h2>
+                <p>यो प्रश्नोत्तरीमा योग, नेचुरोप्याथी र आयुर्वेद सम्बन्धी ६० वटा प्रश्नहरू छन्।</p>
+                <div class="category-info">
+                    <div class="category-item">
+                        <span class="category-icon">🧘‍♂️</span>
+                        <span>योग (२० प्रश्न)</span>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">🌿</span>
+                        <span>आयुर्वेद (२० प्रश्न)</span>
+                    </div>
+                    <div class="category-item">
+                        <span class="category-icon">🌱</span>
+                        <span>नेचुरोप्याथी (२० प्रश्न)</span>
+                    </div>
+                </div>
+                <button id="start-quiz" class="btn btn-primary">प्रश्नोत्तरी सुरु गर्नुहोस्</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-progress">
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <span id="question-counter">१/६०</span>
+            </div>
+
+            <div class="question-card">
+                <div class="question-category">
+                    <span id="current-category" class="category-badge">योग</span>
+                </div>
+                <h2 id="question-text">प्रश्न यहाँ देखिनेछ</h2>
+                <div id="options-container" class="options-container">
+                    <!-- Options will be populated by JavaScript -->
+                </div>
+                <div class="quiz-controls">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>अघिल्लो</button>
+                    <button id="next-btn" class="btn btn-primary" disabled>अर्को</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h2>तपाईंको परिणाम</h2>
+                <div class="score-display">
+                    <div class="total-score">
+                        <span id="total-score">०</span>
+                        <span class="score-label">/ ६०</span>
+                    </div>
+                    <div class="percentage">
+                        <span id="percentage">०%</span>
+                    </div>
+                </div>
+                
+                <div class="category-results">
+                    <div class="category-result">
+                        <span class="category-icon">🧘‍♂️</span>
+                        <span class="category-name">योग</span>
+                        <span id="yoga-score" class="category-score">०/२०</span>
+                    </div>
+                    <div class="category-result">
+                        <span class="category-icon">🌿</span>
+                        <span class="category-name">आयुर्वेद</span>
+                        <span id="ayurveda-score" class="category-score">०/२०</span>
+                    </div>
+                    <div class="category-result">
+                        <span class="category-icon">🌱</span>
+                        <span class="category-name">नेचुरोप्याथी</span>
+                        <span id="naturopathy-score" class="category-score">०/२०</span>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button id="review-answers" class="btn btn-secondary">उत्तरहरू हेर्नुहोस्</button>
+                    <button id="restart-quiz" class="btn btn-primary">फेरि सुरु गर्नुहोस्</button>
+                    <button id="print-result" class="btn btn-outline">प्रिन्ट गर्नुहोस्</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Review Screen -->
+        <div id="review-screen" class="screen">
+            <div class="review-content">
+                <h2>उत्तरहरूको समीक्षा</h2>
+                <div id="review-container">
+                    <!-- Review content will be populated by JavaScript -->
+                </div>
+                <button id="back-to-results" class="btn btn-primary">परिणाममा फर्कनुहोस्</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-app.js"></script>
+</body>
+</html>
